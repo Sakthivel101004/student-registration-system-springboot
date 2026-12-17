@@ -1,9 +1,11 @@
 package com.Sakthivel.StudentRegistrationSystem.Entity;
 
 import jakarta.persistence.*;
+import lombok.Data;
 
 @Entity
 @Table(name="studentdata")
+
 public class StudentEntity {
     @Id
     @GeneratedValue(strategy= GenerationType.IDENTITY)

@@ -1,6 +1,8 @@
 package com.Sakthivel.StudentRegistrationSystem.DTO;
 
 
+import lombok.Data;
+
 
 public class StudentDTO {
     private int serialno;
